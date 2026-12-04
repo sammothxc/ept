@@ -1,0 +1,8 @@
+# Offline FictionBook front end; uses an installed ELKSWeb or WebNX viewer.
+DESC="Offline FB2 reader front end for ELKSWeb"
+GIT=https://github.com/l00nix/fbreader.git
+BRANCH=main
+STABLE=no
+BUILD='sh toolchain/build-external.sh'
+FILES="native/fbreader:/bin/fbreader
+examples/alice-ch1.fb2:/lib/fbreader/alice.fb2"
