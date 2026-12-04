@@ -1,8 +1,7 @@
 # elksweb: direct graphics browser and WebNX Nano-X client
 DESC="Graphical web browser and Nano-X client"
 GIT=https://github.com/l00nix/ELKSWeb.git
-# Switch nightlies to main before retiring the candidate branch.
-BRANCH=dev/0.7.5dev
+BRANCH=main
 # Promote stable deliberately after release validation.
 STABLE_TAG=v0.7
 # Pin the exact client subset tested with this release; no Nano-X server is built.
