@@ -16,8 +16,12 @@ BUILD="tar xzf build/ept-deps/client.tar.gz -C build/ept-deps &&
 ELKSWEB_ELKS=$ELKS MWDIR=build/ept-deps/microwindows-client sh toolchain/build-external.sh &&
 sh toolchain/stage-web-data.sh build/ept-root &&
 mkdir -p build/ept-root/bin &&
-cp build/elksweb build/ept-root/bin/elksweb &&
 cp build/nanox/webnx build/ept-root/bin/webnx &&
-cp share/logo-source.txt build/ept-root/lib/web/logo-src.txt"
+if test -f build/ept-root/lib/man1/web.1; then
+    cp build/elksweb build/ept-root/bin/web
+else
+    cp build/elksweb build/ept-root/bin/elksweb &&
+    cp share/logo-source.txt build/ept-root/lib/web/logo-src.txt
+fi"
 FILES="build/ept-root/bin:/bin
 build/ept-root/lib:/lib"
