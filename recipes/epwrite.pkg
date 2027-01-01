@@ -1,0 +1,8 @@
+# Electric Platen for ELKS. The upstream DOS tags do not build this port.
+DESC="Electric Platen - Word processor for ELKS"
+GIT=https://github.com/l00nix/electric-platen.git
+BRANCH=elks
+STABLE=no
+BUILD="PATH=$WATCOM/binl64:$PATH make -f elks/Makefile TOPDIR=$ELKS"
+FILES="build/elks/epwrite:/bin/epwrite
+elks/epwrite.1:/lib/man1/epwrite.1"
