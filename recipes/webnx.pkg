@@ -1,0 +1,14 @@
+# webnx: standalone Nano-X browser, built alongside the elksweb nightly
+DESC="WebNX graphical web browser for Nano-X"
+# The stable elksweb bundle also owns /bin/webnx and its welcome page.
+REPLACES="elks elksweb"
+GIT=https://github.com/l00nix/ELKSWeb.git
+BRANCH=nightly/split-browsers
+STABLE=no
+FETCH="https://github.com/l00nix/ELKSWeb/releases/download/v0.6/Microwindows-client-source.tar.gz
+c56af8127e1abbc5fb4518f8a0995f681ec23e5df018d8e602e2d78b492a5dd1
+build/ept-deps/client.tar.gz"
+BUILD="tar xzf build/ept-deps/client.tar.gz -C build/ept-deps &&
+ELKSWEB_ELKS=$ELKS MWDIR=build/ept-deps/microwindows-client sh toolchain/build-nanox.sh"
+FILES="build/nanox/webnx:/bin/webnx
+build/nanox/lib:/lib"
