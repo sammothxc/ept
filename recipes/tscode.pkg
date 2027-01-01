@@ -1,0 +1,5 @@
+# tscode: Text Studio Code, the ELKS half; its server runs on the PC from the same repository
+DESC="Code editor, needs tscode-server on a PC"
+GIT=https://github.com/sammothxc/tscode.git
+BUILD="make"
+FILES="tscode:/bin/tscode"
